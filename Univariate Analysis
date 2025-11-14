@@ -1,0 +1,37 @@
+##
+import seaborn as sns
+Seaborn is used for advanced statistical visualizations and provides cleaner, more attractive plots.
+
+##
+sns.countplot(df['Embarked'])
+EXPLANATION: Creates a bar plot showing how many passengers boarded from each port (C, Q, S). Useful for understanding class imbalance in the Embarked feature.
+
+##
+Pie Chart for Gender Distribution
+df['Sex'].value_counts().plot(kind='pie', autopct='%.2f')
+EXPLANATION: Visualizes male vs female distribution in percentage format. Helps identify dataset imbalance across gender.
+
+##
+Histogram of Age
+import matplotlib.pyplot as plt
+plt.hist(df['Age'], bins=5)
+EXPLANATION: Plots the age distribution of passengers grouped into 5 bins. Shows how ages are spread across the dataset.
+
+##
+Age Distribution Using Seaborn
+sns.distplot(df['Age'])
+EXPLANATION: Shows a smoothed probability distribution (KDE) along with a histogram. Useful for identifying skewness in Age.
+
+##
+Operations we can do
+df['Age'].min()
+df['Age'].max()
+df['Age'].mean()
+df['Age'].median()
+df['Age'].describe()
+EXPLANATION: min() / max() → Smallest and largest age values
+mean() → Average age
+median() → Middle value
+describe() → Full summary: count, mean, std, min, quartiles, max
+
+These values provide an overall statistical understanding of the Age column.
